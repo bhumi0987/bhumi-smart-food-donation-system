@@ -1,15 +1,5 @@
 # 🍽️ Smart Food Redistribution Platform
 
-**Live Demo:** https://smart-food-redistribution-platform-eight.vercel.app/ 
-**Repository:** https://github.com/Shraddha-Bankar/Smart-Food-Redistribution-Platform
-
----
-
-# Smart Food Redistribution Platform: A Web-Based System for Reducing Food Waste through Donor–NGO Connectivity
-
-**Author:** Shraddha Bankar  
-**Affiliation:** Computer Science & Engineering Data Science 
-**Date:** June 2026
 
 ---
 
