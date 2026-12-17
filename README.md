@@ -258,10 +258,3 @@ Build for production
 ```bash
 npm run build
 ```
-> **Note:** Update the following before final submission:
->
-> - Live Demo URL
-> - College/University Name
-> - Backend/Database details (if applicable)
-> - Screenshots (optional)
-> - Additional references if used
